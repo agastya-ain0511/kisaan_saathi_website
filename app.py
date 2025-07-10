@@ -8,6 +8,13 @@ from PIL import Image
 import base64
 from io import BytesIO
 
+
+st.set_page_config(
+    page_title="Kisaan Saathi",   # 📝 Your custom title
+    page_icon="🌾",              # ✅ Emoji or URL to your favicon
+    layout="wide",                # optional
+)
+
 # === Custom CSS with Improved Color Scheme ===
 st.markdown("""
 <style>
