@@ -8,11 +8,14 @@ from PIL import Image
 import base64
 from io import BytesIO
 
+# Load your local image (make sure the path is correct)
+icon_image = Image.open("logo.png")  # adjust path as needed
 
+# Set the page config with the local image
 st.set_page_config(
-    page_title="Kisaan Saathi",   # 📝 Your custom title
-    page_icon="🌾",              # ✅ Emoji or URL to your favicon
-    layout="wide",                # optional
+    page_title="Kisaan Saathi",
+    page_icon=icon_image,
+    layout="wide"
 )
 
 # === Custom CSS with Improved Color Scheme ===
@@ -244,7 +247,7 @@ As per the calculations, there is a low chance that you're being exploited. Stil
 - Approach other buyers or reputed aartis who offer better prices.
 - Document everything: Keep records of mandi slips, price offers, and buyer details.
 - Visit the nearest APMC office to file a complaint or raise concerns.
-- If you believe fraud has occurred, you may initiate legal action at your local police station or magistrate's office.
+- If you believe fraud has occurred, you may initiate legal action at your local police station or magistrate’s office.
 
 🌾 Check MSP (Minimum Support Price):
 📎 [Vikaspedia MSP Portal](https://agriculture.vikaspedia.in/viewcontent/agriculture/market-information/minimum-support-price?lgn=en)
@@ -257,7 +260,7 @@ As per the calculations, there is a low chance that you're being exploited. Stil
 1. PM-KISAN – This scheme gives you ₹6000 per year directly into their bank account. The money is sent in 3 equal installments of ₹2000 every 4 months. It helps cover basic farming expenses: [pmkisan.gov.in](https://pmkisan.gov.in)
 2. PMFBY (Crop Insurance) – This is a crop insurance scheme that protects you if your crops get damaged due to floods, droughts, or other natural disasters. You pay a small premium, and the government pays the rest. If your crop fails, you get compensation.: [pmfby.gov.in](https://pmfby.gov.in)
 3. e-NAM – e-NAM is an online platform where you can sell your crops to buyers across India. It increases competition, so you get better prices. It connects many mandis in one place online.: [enam.gov.in](https://enam.gov.in/web/)
-4. Soil Health Card – This gives you a free report about your soil's health — like what nutrients it has or lacks. Based on the report, you'll know what kind of fertilizer to use. This helps grow better crops and save money.: [soilhealth.dac.gov.in](https://soilhealth.dac.gov.in)
+4. Soil Health Card – This gives you a free report about your soil’s health — like what nutrients it has or lacks. Based on the report, you’ll know what kind of fertilizer to use. This helps grow better crops and save money.: [soilhealth.dac.gov.in](https://soilhealth.dac.gov.in)
 5. Agri Infra Fund – This scheme gives you loans at low interest to build things like warehouses, cold storages, or packhouses. It helps store your crops safely and sell them later when prices are better.: [agriinfra.dac.gov.in](https://agriinfra.dac.gov.in)
 """
 
@@ -268,7 +271,7 @@ support_info_farmer = """
 - Approach other buyers or reputed aartis who offer better prices.
 - Document everything: Keep records of mandi slips, price offers, and buyer details.
 - Visit the nearest APMC office to file a complaint or raise concerns.
-- If you believe fraud has occurred, you may initiate legal action at your local police station or magistrate's office.
+- If you believe fraud has occurred, you may initiate legal action at your local police station or magistrate’s office.
 
 🌾 Check MSP (Minimum Support Price):
 📎 [Vikaspedia MSP Portal](https://agriculture.vikaspedia.in/viewcontent/agriculture/market-information/minimum-support-price?lgn=en)
@@ -281,7 +284,7 @@ support_info_farmer = """
 1. PM-KISAN – This scheme gives you ₹6000 per year directly into their bank account. The money is sent in 3 equal installments of ₹2000 every 4 months. It helps cover basic farming expenses: [pmkisan.gov.in](https://pmkisan.gov.in)
 2. PMFBY (Crop Insurance) – This is a crop insurance scheme that protects you if your crops get damaged due to floods, droughts, or other natural disasters. You pay a small premium, and the government pays the rest. If your crop fails, you get compensation.: [pmfby.gov.in](https://pmfby.gov.in)
 3. e-NAM – e-NAM is an online platform where you can sell your crops to buyers across India. It increases competition, so you get better prices. It connects many mandis in one place online.: [enam.gov.in](https://enam.gov.in/web/)
-4. Soil Health Card – This gives you a free report about your soil's health — like what nutrients it has or lacks. Based on the report, you'll know what kind of fertilizer to use. This helps grow better crops and save money.: [soilhealth.dac.gov.in](https://soilhealth.dac.gov.in)
+4. Soil Health Card – This gives you a free report about your soil’s health — like what nutrients it has or lacks. Based on the report, you’ll know what kind of fertilizer to use. This helps grow better crops and save money.: [soilhealth.dac.gov.in](https://soilhealth.dac.gov.in)
 5. Agri Infra Fund – This scheme gives you loans at low interest to build things like warehouses, cold storages, or packhouses. It helps store your crops safely and sell them later when prices are better.: [agriinfra.dac.gov.in](https://agriinfra.dac.gov.in)
 """
 
@@ -319,22 +322,47 @@ def get_image_base64(image_path):
 
 logo_base64 = get_image_base64("logo.png")
 
+# Load and encode logo image as Base64
+def load_logo_base64(path):
+    try:
+        with open(path, "rb") as f:
+            return base64.b64encode(f.read()).decode()
+    except FileNotFoundError:
+        st.error(f"❌ Logo image not found at: {path}")
+        return None
+
+# === Load logo ===
+logo_base64 = load_logo_base64("logo.png")  # ✅ Adjust path if needed
+
 # === App Header ===
 if logo_base64:
     st.markdown(f"""
-    <div class="app-header">
-        <div class="logo-container">
-            <img class="logo-img" src="logo.png" alt="Logo failed to load">
-            <h1 style="color: white; margin: 0;">Kisaan Saathi</h1>
-        </div>
+    <div style="
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        padding: 15px 25px;
+        background-color: #5D4037;  /* Earth & Soil Primary */
+        border-radius: 12px;
+        margin-bottom: 30px;  /* 👈 Space after header */
+    ">
+        <img src="data:image/png;base64,{logo_base64}" alt="Logo" style="height: 50px;">
+        <h1 style="color: white; margin: 0;">Kisaan Saathi</h1>
     </div>
     """, unsafe_allow_html=True)
 else:
     st.markdown("""
-    <div class="app-header">
+    <div style="
+        background-color: #5D4037;
+        padding: 15px 25px;
+        border-radius: 12px;
+        margin-bottom: 30px;
+    ">
         <h1 style="color: white; margin: 0;">Kisaan Saathi</h1>
     </div>
     """, unsafe_allow_html=True)
+
+
 
 # === Main App Functionality ===
 FALLBACK_CSV_PATH = "mandi_prices.csv"
@@ -639,7 +667,26 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 
-st.markdown('<h3 class="contact-header">🌾 Connect With Us</h3>', unsafe_allow_html=True)
+# Load and convert the image to base64
+def get_base64_image(image_path):
+    with open(image_path, "rb") as f:
+        data = f.read()
+    return base64.b64encode(data).decode()
+
+# Get Base64 string of the image
+img_base64 = get_base64_image("logo.png")  # Adjust path
+
+# Create HTML with embedded image
+html_code = f"""
+<h3 class="contact-header">
+    <img src="data:image/png;base64,{img_base64}" alt="icon" style="height:24px; vertical-align:middle; margin-right:8px;">
+    Connect With Us
+</h3>
+"""
+
+# Display in Streamlit
+st.markdown(html_code, unsafe_allow_html=True)
+
 
 cols = st.columns(4)
 platforms = [
@@ -665,7 +712,7 @@ platforms = [
         "name": "Email",
         "icon": "https://cdn-icons-png.flaticon.com/512/732/732200.png",
         "handle": "support@kisaansaathi.in",
-        "url": "mailto:support@kisaansaathi.in"
+        "url": "mailto:help@kisaansaathi.in"
     }
 ]
 
