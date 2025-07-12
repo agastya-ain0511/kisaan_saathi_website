@@ -345,7 +345,7 @@ def load_fallback_csv():
         df = pd.read_csv(FALLBACK_CSV_PATH)
         return clean_columns(df)
     else:
-        st.error(f"❌ CSV file not found at {FALLBACK_CSV_PATH}")
+        st.error(f"")
         return pd.DataFrame()
 
 def clean_columns(df):
