@@ -664,8 +664,8 @@ platforms = [
     {
         "name": "Email",
         "icon": "https://cdn-icons-png.flaticon.com/512/732/732200.png",
-        "handle": "support@farmerhelp.in",
-        "url": "mailto:support@farmerhelp.in"
+        "handle": "help@kisaansaathi.in",
+        "url": "mailto:help@kisaansaathi.in"
     }
 ]
 
