@@ -241,75 +241,108 @@ st.markdown("""
 
 # === Support Info Blocks ===
 support_info = """
-As per the calculations, there is a low chance that you're being exploited. Still, if you have any concerns, you may look at the following steps:
+जैसा कि गणनाओं के अनुसार दिखता है, आपके शोषित होने की संभावना कम है। फिर भी, यदि आपको कोई चिंता है, तो आप निम्नलिखित कदम उठा सकते हैं:
 
-✅ Recommended Actions:
-- Approach other buyers or reputed aartis who offer better prices.
-- Document everything: Keep records of mandi slips, price offers, and buyer details.
-- Visit the nearest APMC office to file a complaint or raise concerns.
-- If you believe fraud has occurred, you may initiate legal action at your local police station or magistrate’s office.
+✅ सुझावित कदम:
 
-🌾 Check MSP (Minimum Support Price):
-📎 [Vikaspedia MSP Portal](https://agriculture.vikaspedia.in/viewcontent/agriculture/market-information/minimum-support-price?lgn=en)
+- अन्य खरीदारों या प्रतिष्ठित आढ़तियों से संपर्क करें जो बेहतर दाम देते हों।
 
-📞 Helpline Numbers:
-- Kisan Call Centre: 1800-180-1551
-- PM-KISAN Helpdesk: 011-24300606
+- सब कुछ दस्तावेज़ करें: मंडी स्लिप्स, मूल्य प्रस्ताव और खरीदारों का विवरण सुरक्षित रखें।
 
-📋 Popular Government Schemes for Farmers:
-1. PM-KISAN – This scheme gives you ₹6000 per year directly into their bank account. The money is sent in 3 equal installments of ₹2000 every 4 months. It helps cover basic farming expenses: [pmkisan.gov.in](https://pmkisan.gov.in)
-2. PMFBY (Crop Insurance) – This is a crop insurance scheme that protects you if your crops get damaged due to floods, droughts, or other natural disasters. You pay a small premium, and the government pays the rest. If your crop fails, you get compensation.: [pmfby.gov.in](https://pmfby.gov.in)
-3. e-NAM – e-NAM is an online platform where you can sell your crops to buyers across India. It increases competition, so you get better prices. It connects many mandis in one place online.: [enam.gov.in](https://enam.gov.in/web/)
-4. Soil Health Card – This gives you a free report about your soil’s health — like what nutrients it has or lacks. Based on the report, you’ll know what kind of fertilizer to use. This helps grow better crops and save money.: [soilhealth.dac.gov.in](https://soilhealth.dac.gov.in)
-5. Agri Infra Fund – This scheme gives you loans at low interest to build things like warehouses, cold storages, or packhouses. It helps store your crops safely and sell them later when prices are better.: [agriinfra.dac.gov.in](https://agriinfra.dac.gov.in)
+- नज़दीकी APMC कार्यालय जाएँ और शिकायत या चिंता दर्ज कराएँ।
+
+- यदि आपको लगता है कि आपके साथ धोखा हुआ है, तो अपने स्थानीय पुलिस स्टेशन या मजिस्ट्रेट के पास कानूनी कार्रवाई शुरू कर सकते हैं।
+
+🌾 MSP (न्यूनतम समर्थन मूल्य) जाँचें:
+📎 Vikaspedia MSP Portal
+
+📞 हेल्पलाइन नंबर:
+
+किसान कॉल सेंटर: 1800-180-1551
+
+PM-KISAN हेल्पडेस्क: 011-24300606
+
+📋 किसानों के लिए सरकारी योजनाएँ:
+
+PM-KISAN – यह योजना किसानों के बैंक खाते में सीधे ₹6000 प्रति वर्ष देती है। यह राशि 4 महीने में ₹2000 की तीन बराबर किस्तों में भेजी जाती है। इससे बुनियादी खेती खर्चों में मदद मिलती है: pmkisan.gov.in
+
+PMFBY (फसल बीमा) – यह फसल बीमा योजना है जो बाढ़, सूखा या अन्य प्राकृतिक आपदाओं से फसल के नुकसान की स्थिति में सुरक्षा देती है। किसान थोड़ा प्रीमियम देते हैं और बाकी सरकार देती है। फसल खराब होने पर मुआवजा मिलता है: pmfby.gov.in
+
+e-NAM – e-NAM एक ऑनलाइन प्लेटफॉर्म है जहाँ आप अपनी फसल पूरे भारत के खरीदारों को बेच सकते हैं। इससे प्रतिस्पर्धा बढ़ती है और बेहतर दाम मिलते हैं। यह कई मंडियों को एक जगह जोड़ता है: enam.gov.in
+
+सॉयल हेल्थ कार्ड – यह आपके खेत की मिट्टी की सेहत की रिपोर्ट मुफ्त देता है — जैसे कौन से पोषक तत्व मौजूद या कम हैं। इस रिपोर्ट के आधार पर सही उर्वरक का चयन कर सकते हैं, जिससे फसल बेहतर होती है और पैसे की बचत होती है: soilhealth.dac.gov.in
+
+एग्री इंफ्रा फंड – इस योजना के तहत आप वेयरहाउस, कोल्ड स्टोरेज या पैकहाउस बनाने के लिए कम ब्याज दर पर ऋण ले सकते हैं। इससे आप अपनी फसल सुरक्षित रखकर बेहतर दाम मिलने पर बेच सकते हैं: agriinfra.dac.gov.in
 """
 
 support_info_farmer = """
-🔍 As per the calculations, there is a chance that you're being exploited. You are suggested to look at following steps:
+🔍 गणनाओं के अनुसार, ऐसा हो सकता है कि आपके साथ धोखा हो रहा है। कृपया निम्नलिखित कदम अपनाएँ:
 
-✅ Recommended Actions:
-- Approach other buyers or reputed aartis who offer better prices.
-- Document everything: Keep records of mandi slips, price offers, and buyer details.
-- Visit the nearest APMC office to file a complaint or raise concerns.
-- If you believe fraud has occurred, you may initiate legal action at your local police station or magistrate’s office.
+✅ सुझावित कदम:
 
-🌾 Check MSP (Minimum Support Price):
-📎 [Vikaspedia MSP Portal](https://agriculture.vikaspedia.in/viewcontent/agriculture/market-information/minimum-support-price?lgn=en)
+- अन्य खरीदारों या प्रतिष्ठित आढ़तियों से संपर्क करें जो बेहतर दाम दे सकें।
 
-📞 Helpline Numbers:
-- Kisan Call Centre: 1800-180-1551
-- PM-KISAN Helpdesk: 011-24300606
+- हर चीज़ का रिकॉर्ड रखें: मंडी की पर्चियां, मूल्य प्रस्ताव और खरीदारों की जानकारी संभालकर रखें।
 
-📋 Popular Government Schemes for Farmers:
-1. PM-KISAN – This scheme gives you ₹6000 per year directly into their bank account. The money is sent in 3 equal installments of ₹2000 every 4 months. It helps cover basic farming expenses: [pmkisan.gov.in](https://pmkisan.gov.in)
-2. PMFBY (Crop Insurance) – This is a crop insurance scheme that protects you if your crops get damaged due to floods, droughts, or other natural disasters. You pay a small premium, and the government pays the rest. If your crop fails, you get compensation.: [pmfby.gov.in](https://pmfby.gov.in)
-3. e-NAM – e-NAM is an online platform where you can sell your crops to buyers across India. It increases competition, so you get better prices. It connects many mandis in one place online.: [enam.gov.in](https://enam.gov.in/web/)
-4. Soil Health Card – This gives you a free report about your soil’s health — like what nutrients it has or lacks. Based on the report, you’ll know what kind of fertilizer to use. This helps grow better crops and save money.: [soilhealth.dac.gov.in](https://soilhealth.dac.gov.in)
-5. Agri Infra Fund – This scheme gives you loans at low interest to build things like warehouses, cold storages, or packhouses. It helps store your crops safely and sell them later when prices are better.: [agriinfra.dac.gov.in](https://agriinfra.dac.gov.in)
+- नज़दीकी APMC कार्यालय जाएँ और वहाँ शिकायत या अपनी समस्या दर्ज कराएँ।
+
+- अगर आपको लगता है कि धोखाधड़ी हुई है, तो अपने स्थानीय पुलिस थाने या मजिस्ट्रेट कार्यालय में कानूनी कार्रवाई शुरू कर सकते हैं।
+
+🌾 MSP (न्यूनतम समर्थन मूल्य) देखें:
+📎 Vikaspedia MSP Portal
+
+📞 हेल्पलाइन नंबर:
+
+किसान कॉल सेंटर: 1800-180-1551
+
+PM-KISAN हेल्पडेस्क: 011-24300606
+
+📋 किसानों के लिए सरकारी योजनाएँ:
+
+PM-KISAN – इस योजना में हर साल सीधे आपके बैंक खाते में ₹6000 दिए जाते हैं। यह राशि 4 महीने में ₹2000 की तीन बराबर किस्तों में भेजी जाती है, जिससे बुनियादी खेती खर्चों में मदद मिलती है: pmkisan.gov.in
+
+PMFBY (फसल बीमा) – यह योजना बाढ़, सूखा या अन्य प्राकृतिक आपदाओं से फसल के नुकसान पर सुरक्षा देती है। किसान थोड़ा प्रीमियम देते हैं और बाकी सरकार देती है। फसल खराब होने पर मुआवजा मिलता है: pmfby.gov.in
+
+e-NAM – यह एक ऑनलाइन प्लेटफॉर्म है जहाँ आप अपनी फसल देशभर के खरीदारों को बेच सकते हैं। इससे प्रतिस्पर्धा बढ़ती है और दाम भी बेहतर मिलते हैं। यह कई मंडियों को एक साथ जोड़ता है: enam.gov.in
+
+सॉयल हेल्थ कार्ड – यह आपके खेत की मिट्टी की रिपोर्ट मुफ्त देता है – जैसे मिट्टी में कौन से पोषक तत्व कम हैं। इससे आप सही उर्वरक चुन सकते हैं, फसल बेहतर होगी और पैसा भी बचेगा: soilhealth.dac.gov.in
+
+एग्री इन्फ्रा फंड – इसके तहत कम ब्याज पर ऋण मिलता है, जिससे गोदाम, कोल्ड स्टोरेज या पैकहाउस बनाए जा सकते हैं। इससे फसल को सुरक्षित रखकर अच्छे दाम पर बेचा जा सकता है: agriinfra.dac.gov.in
 """
 
 support_info_bsdk = """
-However, you can look at the following information:
+यहाँ कुछ महत्वपूर्ण जानकारी देख सकते हैं:
 
-✅ Recommended Actions:
-- Approach other buyers or reputed aartis who offer better prices.
-- Document everything: Keep records of mandi slips, price offers, and buyer details.
-- Visit the nearest APMC office to file a complaint or raise concerns.
-- If you believe fraud has occurred, you may initiate legal action at your local police station or magistrate's office.
+✅ अनुशंसित कदम:
 
-🌾 Check MSP (Minimum Support Price):
-📎 [Vikaspedia MSP Portal](https://agriculture.vikaspedia.in/viewcontent/agriculture/market-information/minimum-support-price?lgn=en)
+- अन्य खरीदारों या प्रतिष्ठित आढ़तियों से संपर्क करें, जो बेहतर दाम दे सकते हैं।
 
-📞 Helpline Numbers:
-- Kisan Call Centre: 1800-180-1551
-- PM-KISAN Helpdesk: 011-24300606
+- हर चीज़ का रिकॉर्ड रखें: मंडी स्लिप्स, मूल्य प्रस्ताव और खरीदार की जानकारी सुरक्षित रखें।
 
-📋 Popular Government Schemes for Farmers:
-1. PM-KISAN – This scheme gives you ₹6000 per year directly into their bank account. The money is sent in 3 equal installments of ₹2000 every 4 months. It helps cover basic farming expenses: [pmkisan.gov.in](https://pmkisan.gov.in)
-2. PMFBY (Crop Insurance) – This is a crop insurance scheme that protects you if your crops get damaged due to floods, droughts, or other natural disasters. You pay a small premium, and the government pays the rest. If your crop fails, you get compensation.: [pmfby.gov.in](https://pmfby.gov.in)
-3. e-NAM – e-NAM is an online platform where you can sell your crops to buyers across India. It increases competition, so you get better prices. It connects many mandis in one place online.: [enam.gov.in](https://enam.gov.in/web/)
-4. Soil Health Card – This gives you a free report about your soil's health — like what nutrients it has or lacks. Based on the report, you'll know what kind of fertilizer to use. This helps grow better crops and save money.: [soilhealth.dac.gov.in](https://soilhealth.dac.gov.in)
-5. Agri Infra Fund – This scheme gives you loans at low interest to build things like warehouses, cold storages, or packhouses. It helps store your crops safely and sell them later when prices are better.: [agriinfra.dac.gov.in](https://agriinfra.dac.gov.in)
+- नज़दीकी APMC कार्यालय जाकर शिकायत दर्ज करें या अपनी समस्या साझा करें।
+
+- अगर आपको लगता है कि धोखाधड़ी हुई है, तो अपने स्थानीय पुलिस स्टेशन या मजिस्ट्रेट कार्यालय में कानूनी कार्रवाई शुरू करें।
+
+🌾 MSP (न्यूनतम समर्थन मूल्य) देखें:
+📎 Vikaspedia MSP Portal
+
+📞 हेल्पलाइन नंबर:
+
+किसान कॉल सेंटर: 1800-180-1551
+
+PM-KISAN हेल्पडेस्क: 011-24300606
+
+📋 किसानों के लिए सरकारी योजनाएँ:
+
+PM-KISAN – इस योजना के तहत हर साल सीधे आपके बैंक खाते में ₹6000 मिलते हैं। यह रकम 4 महीने में ₹2000 की 3 बराबर किस्तों में आती है, जिससे खेती के बुनियादी खर्चों में मदद मिलती है: pmkisan.gov.in
+
+PMFBY (फसल बीमा) – यह योजना बाढ़, सूखा या प्राकृतिक आपदाओं से फसल के नुकसान पर सुरक्षा देती है। इसमें किसान थोड़ा प्रीमियम देते हैं, बाकी सरकार देती है। फसल खराब होने पर मुआवजा मिलता है: pmfby.gov.in
+
+e-NAM – यह एक ऑनलाइन प्लेटफ़ॉर्म है जहाँ आप देशभर के खरीदारों को अपनी फसल बेच सकते हैं। इससे प्रतियोगिता बढ़ती है और बेहतर दाम मिलते हैं। यह कई मंडियों को एक साथ जोड़ता है: enam.gov.in
+
+सॉयल हेल्थ कार्ड – यह मिट्टी की सेहत की मुफ्त रिपोर्ट देता है — जैसे इसमें कौन से पोषक तत्व कम हैं। इस आधार पर सही उर्वरक चुन सकते हैं, जिससे फसल अच्छी होगी और खर्च भी कम होगा: soilhealth.dac.gov.in
+
+एग्री इन्फ्रा फंड – इसके तहत कम ब्याज पर ऋण मिलता है, जिससे गोदाम, कोल्ड स्टोरेज या पैकहाउस बना सकते हैं। इससे फसल सुरक्षित रखकर अच्छे दाम मिलने पर बेच सकते हैं: agriinfra.dac.gov.in
 """
 
 # === Logo Handling ===
@@ -334,20 +367,131 @@ def load_logo_base64(path):
 # === Load logo ===
 logo_base64 = load_logo_base64("logo.png")  # ✅ Adjust path if needed
 
+# === ABOUT US SECTION ===
+st.markdown("""
+<style>
+.about-container {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #FFF8E1;
+    border-radius: 12px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+}
+.about-left {
+    flex: 1;
+    min-width: 200px;
+    text-align: center;
+}
+.about-left img {
+    max-width: 320px;
+    width: 100%;
+    height: auto;
+    border: 3px solid #5D4037;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about-right {
+    flex: 2;
+    min-width: 300px;
+}
+.about-right h2 {
+    color: #5D4037;
+    margin-bottom: 1rem;
+}
+.about-right p {
+    color: #4E342E;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.about-description {
+    background-color: #FFFFFF;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.07);
+    margin-bottom: 2.5rem;
+    text-align: center;
+}
+.about-description h3 {
+    color: #2E7D32;
+    margin-bottom: 1rem;
+}
+.about-description p {
+    font-size: 1.1rem;
+    color: #555;
+    line-height: 1.7;
+    max-width: 800px;
+    margin: 0 auto;
+}
+</style>
+""", unsafe_allow_html=True)
+
+# Top About Section with Logo and Heading
+st.markdown(f"""
+<div class="about-container">
+    <div class="about-left">
+        <img src="data:image/png;base64,{logo_base64}" alt="Kisaan Saathi Logo">
+    </div>
+    <div class="about-right">
+        <h2>🌾 About Us / हमारे बारे में  🌾</h2>
+        <p>
+           किसानSaathi एक सामाजिक संस्था है, जिसका लक्ष्य है भारत के किसानों को सशक्त बनाना और मंडियों में शोषण से बचाना। हम मानते हैं कि हर किसान को उसकी मेहनत का उचित दाम मिलना चाहिए।
+
+हमारी पहल के माध्यम से किसान आसानी से मंडी के दाम, न्यूनतम समर्थन मूल्य (MSP) और अन्य महत्वपूर्ण जानकारी जान सकते हैं, ताकि वे बेहतर निर्णय ले सकें। इसके साथ-साथ हम किसानों को सरकारी योजनाओं, बीमा और तकनीकी सहायता की भी जानकारी देते हैं।
+
+हमारा उद्देश्य सिर्फ जानकारी देना नहीं, बल्कि किसानों को एक मज़बूत साथी बनकर उनका आत्मविश्वास बढ़ाना है, ताकि वे किसी भी मुश्किल का सामना कर सकें और अपने हक के लिए आवाज़ उठा सकें।किसानSaathi पर हमें गर्व है कि हम देश के लाखों किसानों के साथ जुड़कर एक ईमानदार, पारदर्शी और आत्मनिर्भर कृषि व्यवस्था की ओर कदम बढ़ा रहे हैं।
+
+क्योंकि हम मानते हैं - जब किसान मज़बूत होगा, तभी देश भी मज़बूत होगा। 🌱
+        </p>
+    </div>
+</div>
+""", unsafe_allow_html=True)
+
+# Centered Description Section
+st.markdown("""
+<div class="about-description">
+    <h3>🌾 About the Programme / हमारे ऐप के बारे में </h3>
+    <p>
+       किसानSaathi एक ऐसा डिजिटल ऐप है जो किसानों को मंडी में फसलों की सही कीमत जानने, अपनी कीमत की तुलना करने और संभावित शोषण की पहचान करने में मदद करता है। हमारा मकसद किसानों को सशक्त बनाना है, ताकि वे सही जानकारी के आधार पर अपने उत्पाद बेच सकें और अच्छा दाम प्राप्त कर सकें।
+
+✅ इस ऐप के ज़रिए किसान:
+
+- अपनी फसल का राज्य, ज़िला, मंडी, किस्म और ग्रेड चुनकर ताज़ा मंडी भाव देख सकते हैं।
+
+- अपना बेचा हुआ दाम डालकर, मॉडल प्राइस और मार्केट रेंज से तुलना कर सकते हैं।
+
+- सिस्टम उन्हें बताएगा कि उनकी कीमत औसत कीमत से कितनी अलग है और क्या कहीं शोषण हो रहा है।
+
+- अगर शोषण की आशंका हो, तो किसान को सुझाए गए कदम, सरकारी हेल्पलाइन और योजनाओं की जानकारी मिलती है।
+
+📊 हमारा उद्देश्य सिर्फ़ डेटा देना नहीं, बल्कि किसानों को सटीक और सरल तरीके से अपनी स्थिति समझने में मदद करना है, ताकि वे मंडी में मजबूत होकर सौदा कर सकें।
+
+🌱 इसके अलावा, किसानSaathi किसानों को MSP चेक करने, सरकारी स्कीम्स के लिंक, हेल्पलाइन नंबर और अन्य सहायताएँ भी एक ही जगह पर उपलब्ध कराता है।
+    </p>
+</div>
+""", unsafe_allow_html=True)
+
+
 # === App Header ===
 if logo_base64:
     st.markdown(f"""
     <div style="
         display: flex;
         align-items: center;
+        justify-content: center;
         gap: 15px;
         padding: 15px 25px;
         background-color: #5D4037;  /* Earth & Soil Primary */
         border-radius: 12px;
         margin-bottom: 30px;  /* 👈 Space after header */
     ">
-        <img src="data:image/png;base64,{logo_base64}" alt="Logo" style="height: 50px;">
-        <h1 style="color: white; margin: 0;">Kisaan Saathi</h1>
+        <h1 style="color: white; margin: 0;">किसान Saathi</h1>
     </div>
     """, unsafe_allow_html=True)
 else:
@@ -358,7 +502,7 @@ else:
         border-radius: 12px;
         margin-bottom: 30px;
     ">
-        <h1 style="color: white; margin: 0;">Kisaan Saathi</h1>
+        <h1 style="color: white; margin: 0;">किसान Saathi</h1>
     </div>
     """, unsafe_allow_html=True)
 
@@ -400,37 +544,37 @@ if not csv_df.empty:
     # === Input Section ===
     with st.container():
         st.markdown("""
-        <div class="custom-card">
-            <h3 style="color: var(--primary); margin-top:0;">Location & Crop Details</h3>
+        <div class="custom-card" style="text-align: center;">
+            <h3 style="color: var(--primary); margin-top:0; ">📍 Location & Crop Details (स्थान और फ़सल की जानकारी)</h3>
         """, unsafe_allow_html=True)
         
         col1, col2 = st.columns(2)
         with col1:
-            state = st.selectbox("State:", get_unique("state"))
-            district = st.selectbox("District:", get_unique("district", filters={"state": state}))
-            market = st.selectbox("Market:", get_unique("market", filters={"state": state, "district": district}))
+            state = st.selectbox("State (राज्य):", get_unique("state"))
+            district = st.selectbox("District (ज़िला):", get_unique("district", filters={"state": state}))
+            market = st.selectbox("Select Market / मंडी चुनें::", get_unique("market", filters={"state": state, "district": district}))
         
         with col2:
-            commodity = st.selectbox("Commodity:", get_unique("commodity"))
-            variety = st.selectbox("Variety:", get_unique("variety", filters={"commodity": commodity}))
-            grade = st.selectbox("Grade:", get_unique("grade", filters={"commodity": commodity, "variety": variety}))
+            commodity = st.selectbox("Select Commodity / फ़सल चुनें:", get_unique("commodity"))
+            variety = st.selectbox("Select Variety / किस्म चुनें:", get_unique("variety", filters={"commodity": commodity}))
+            grade = st.selectbox("Select Grade / ग्रेड चुनें:", get_unique("grade", filters={"commodity": commodity, "variety": variety}))
         
         st.markdown("</div>", unsafe_allow_html=True)
     
     # === Price Input ===
     with st.container():
         st.markdown("""
-        <div class="custom-card">
-            <h3 style="color: var(--primary); margin-top:0;">Price Information</h3>
+        <div class="custom-card" style="text-align: center;">
+            <h3 style="color: var(--primary); margin-top:0;">Price Information / कीमत की जानकारी</h3>
         """, unsafe_allow_html=True)
         
-        price_input = st.number_input("Your Price ₹:", min_value=0.0, step=0.5)
+        price_input = st.number_input("कृपया अपना मूल्य (₹ प्रति किलो) दर्ज करें / Please enter your (per KG) price ₹:", min_value=0.0, step=0.5)
         
         st.markdown("</div>", unsafe_allow_html=True)
 
     # === Submit Button ===
-    if st.button("🔍 Get Mandi Price"):
-        with st.spinner("Fetching from API..."):
+    if st.button("🔍 मंडी भाव देखें"):
+        with st.spinner("Loading...."):
             filters = {
                 "state": state,
                 "district": district,
@@ -470,12 +614,12 @@ if not csv_df.empty:
                     source = "API"
 
             if result.empty:
-                st.warning("🔁 Falling back to local CSV...")
+                st.warning("🔁 कल के मंडी भाव देख रहे हैं… कृपया प्रतीक्षा करें…")
                 result = filter_df(csv_df)
                 source = "CSV"
 
             if result.empty:
-                st.error("❌ No matching record found.")
+                st.error("❌ माफ़ कीजिए, इस समय आपके चुने हुए मंडी जानकारी का रिकॉर्ड नहीं है")
                 st.markdown(support_info_bsdk, unsafe_allow_html=True)
             else:
                 row = result.iloc[0]
@@ -483,10 +627,10 @@ if not csv_df.empty:
                 # Display results in styled cards
                 st.markdown(f"""
                 <div class="custom-card">
-                    <h3 style="color: var(--primary); margin-top:0;">📄 Record from {source}</h3>
+                    <h3 style="color: var(--primary); margin-top:0;">📄 रिकॉर्ड मिल गया:</h3>
                     <p style="color: var(--text);">{row.get('state', '')} > {row.get('district', '')} > {row.get('market', '')}</p>
-                    <p style="color: var(--text);">{row.get('commodity', '')} ({row.get('variety', '')} - Grade {row.get('grade', '')})</p>
-                    {'<p style="color: var(--text);">📅 Date: ' + row['arrival_date'] + '</p>' if 'arrival_date' in row else ''}
+                    <p style="color: var(--text);">{row.get('commodity', '')} ({row.get('variety', '')} - Grade (ग्रेड): {row.get('grade', '')})</p>
+                    {'<p style="color: var(--text);">📅 तिथि (Date): ' + row['arrival_date'] + '</p>' if 'arrival_date' in row else ''}
                 </div>
                 """, unsafe_allow_html=True)
 
@@ -502,28 +646,28 @@ if not csv_df.empty:
                 with col1:
                     st.markdown(f"""
                     <div class="price-card">
-                        <p>Min Price</p>
+                        <p>सबसे कम भाव (प्रति किलो)</p>
                         <p style="color: var(--primary); font-weight:600; font-size:1.2rem;">₹{min_price:.2f}</p>
                     </div>
                     """, unsafe_allow_html=True)
                 with col2:
                     st.markdown(f"""
                     <div class="price-card">
-                        <p>Max Price</p>
+                        <p>अधिकतम मूल्य (प्रति किलो)</p>
                         <p style="color: var(--primary); font-weight:600; font-size:1.2rem;">₹{max_price:.2f}</p>
                     </div>
                     """, unsafe_allow_html=True)
                 with col3:
                     st.markdown(f"""
                     <div class="price-card">
-                        <p>Modal Price</p>
+                        <p>मॉडल प्राइस (प्रति किलो) [ यह वह औसत भाव है जिस पर उस दिन ज़्यादातर किसानों की फसल बिकी होती है। इससे किसान को पता चलता है कि उस दिन मंडी में फसल का मुख्य या सामान्य रेट क्या था। ]</p>
                         <p style="color: var(--primary); font-weight:600; font-size:1.2rem;">₹{modal_price:.2f}</p>
                     </div>
                     """, unsafe_allow_html=True)
                 with col4:
                     st.markdown(f"""
                     <div class="price-card" style="background: #f0f7f0;">
-                        <p>Your Price</p>
+                        <p>आपका मूल्य</p>
                         <p style="color: var(--text); font-weight:600; font-size:1.2rem;">₹{price_input:.2f}</p>
                     </div>
                     """, unsafe_allow_html=True)
@@ -539,9 +683,8 @@ if not csv_df.empty:
                     if exploitation_coefficient > 0.75:
                         st.markdown(f"""
                         <div class="exploitation-high">
-                            <p>📉 Deviation: {deviation:.2%}</p>
-                            <p>📊 Position in Price Band: {position:.2f}</p>
-                            <p>⚖ Exploitation Coefficient: {exploitation_coefficient}</p>
+                            <p>📉 आपका दिया गया मूल्य मॉडल प्राइस से इस प्रतिशत से भिन्न है: {deviation:.2%}</p>
+                            <p>📊 आपके दिए गए मुल्य का मूल्य सीमा में स्थान: {position:.2f}</p>
                         </div>
                         """, unsafe_allow_html=True)
                         st.error("🔴 आपका बहुत बुरी तरह से शोषण किया जा रहा है")
@@ -549,9 +692,8 @@ if not csv_df.empty:
                     elif exploitation_coefficient > 0.5:
                         st.markdown(f"""
                         <div class="exploitation-medium">
-                            <p>📉 Deviation: {deviation:.2%}</p>
-                            <p>📊 Position in Price Band: {position:.2f}</p>
-                            <p>⚖ Exploitation Coefficient: {exploitation_coefficient}</p>
+                            <p>📉 आपका दिया गया मूल्य मॉडल प्राइस से इस प्रतिशत से भिन्न है: {deviation:.2%}</p>
+                            <p>📊 आपके दिए गए मुल्य का मूल्य सीमा में स्थान: {position:.2f}</p>
                         </div>
                         """, unsafe_allow_html=True)
                         st.warning("🟠 आपका शोषण किया जा रहा है.")
@@ -559,9 +701,8 @@ if not csv_df.empty:
                     elif exploitation_coefficient > 0.25:
                         st.markdown(f"""
                         <div class="exploitation-low">
-                            <p>📉 Deviation: {deviation:.2%}</p>
-                            <p>📊 Position in Price Band: {position:.2f}</p>
-                            <p>⚖ Exploitation Coefficient: {exploitation_coefficient}</p>
+                            <p>📉 आपका दिया गया मूल्य मॉडल प्राइस से इस प्रतिशत से भिन्न है: {deviation:.2%}</p>
+                            <p>📊 आपके दिए गए मुल्य का मूल्य सीमा में स्थान: {position:.2f}</p>
                         </div>
                         """, unsafe_allow_html=True)
                         st.info("🟡 शायद से आपका शोषण किया जा रहा है")
@@ -569,9 +710,8 @@ if not csv_df.empty:
                     else:
                         st.markdown(f"""
                         <div class="exploitation-none">
-                            <p>📉 Deviation: {deviation:.2%}</p>
-                            <p>📊 Position in Price Band: {position:.2f}</p>
-                            <p>⚖ Exploitation Coefficient: {exploitation_coefficient}</p>
+                            <p>📉 आपका दिया गया मूल्य मॉडल प्राइस से इस प्रतिशत से भिन्न है: {deviation:.2%}</p>
+                            <p>📊 आपके दिए गए मुल्य का मूल्य सीमा में स्थान: {position:.2f}</p>
                         </div>
                         """, unsafe_allow_html=True)
                         st.success("✅ निष्पक्ष व्यापार.")
@@ -680,7 +820,7 @@ img_base64 = get_base64_image("logo.png")  # Adjust path
 html_code = f"""
 <h3 class="contact-header">
     <img src="data:image/png;base64,{img_base64}" alt="icon" style="height:24px; vertical-align:middle; margin-right:8px;">
-    Connect With Us
+    हमसे जुड़ें / Connect With Us
 </h3>
 """
 
@@ -730,20 +870,20 @@ for i, platform in enumerate(platforms):
 
 st.markdown("""
 <div style="margin: 2rem 0;">
-    <h4 style="color: #4CAF50; text-align: center;">☎️ Direct Helpline</h4>
+    <h4 style="color: #4CAF50; text-align: center;">☎️ प्रत्यक्ष हेल्पलाइन / Direct Helpline</h4>
     <div class="columns-container" style="margin-top: 1rem;">
         <div class="column-item">
             <div class="phone-card">
-                <p class="contact-label">Customer Support</p>
+                <p class="contact-label">आपकी सहायता के लिए / Customer Support</p>
                 <p class="phone-number">+91 97111 11151</p>
-                <p class="contact-detail">For general queries</p>
+                <p class="contact-detail">सामान्य पूछताछ के लिए / For general queries</p>
             </div>
         </div>
         <div class="column-item">
             <div class="phone-card">
-                <p class="contact-label">Technical Support</p>
+                <p class="contact-label">अगर ऐप काम ना कर रहा हो / Technical Support</p>
                 <p class="phone-number">+91 98119 15851</p>
-                <p class="contact-detail">For app issues</p>
+                <p class="contact-detail">ऐप से संबंधित सहायता के लिए / For app issues</p>
             </div>
         </div>
     </div>
@@ -752,8 +892,8 @@ st.markdown("""
 
 st.markdown("""
 <div class="availability">
-    <p><b>🕒 Available:</b> Mon-Sat, 9AM–6PM IST</p>
-    <p><b>📧 Response Time:</b> Within 24 hours</p>
+    <p><b>🕒 हमारी सेवा का समय / Availability:</b>प्रति दिन, सुबह के नौ बजे से रात के दस बजे तक / Daily, 9:00 AM – 10:00 PM IST</p>
+    <p><b>📧 प्रतिक्रिया समय / Response Time:</b>चौबीस घंटे के भीतर / Within 24 hours</p>
 </div>
 """, unsafe_allow_html=True)
 
