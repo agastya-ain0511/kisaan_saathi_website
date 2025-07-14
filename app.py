@@ -552,7 +552,7 @@ if not csv_df.empty:
         with col1:
             state = st.selectbox("State (राज्य):", get_unique("state"))
             district = st.selectbox("District (ज़िला):", get_unique("district", filters={"state": state}))
-            market = st.selectbox("Select Market / मंडी चुनें::", get_unique("market", filters={"state": state, "district": district}))
+            market = st.selectbox("Select Market / मंडी चुनें:", get_unique("market", filters={"state": state, "district": district}))
         
         with col2:
             commodity = st.selectbox("Select Commodity / फ़सल चुनें:", get_unique("commodity"))
@@ -569,7 +569,6 @@ if not csv_df.empty:
         """, unsafe_allow_html=True)
         
         price_input = st.number_input("कृपया अपना मूल्य (₹ प्रति किलो) दर्ज करें / Please enter your (per KG) price ₹:", min_value=0.0, step=0.5)
-        
         st.markdown("</div>", unsafe_allow_html=True)
 
     # === Submit Button ===
@@ -646,35 +645,35 @@ if not csv_df.empty:
                 with col1:
                     st.markdown(f"""
                     <div class="price-card">
-                        <p>सबसे कम भाव (प्रति किलो)</p>
-                        <p style="color: var(--primary); font-weight:600; font-size:1.2rem;">₹{min_price:.2f}</p>
+                        <p> <b>सबसे कम भाव (प्रति किलो) </b></p>
+                        <p style="color: var(--primary); font-weight:600; font-size:1.2rem;">₹{min_price/100:.2f}</p>
                     </div>
                     """, unsafe_allow_html=True)
                 with col2:
                     st.markdown(f"""
                     <div class="price-card">
-                        <p>अधिकतम मूल्य (प्रति किलो)</p>
-                        <p style="color: var(--primary); font-weight:600; font-size:1.2rem;">₹{max_price:.2f}</p>
+                        <p><b>अधिकतम मूल्य (प्रति किलो)</b></p>
+                        <p style="color: var(--primary); font-weight:600; font-size:1.2rem;">₹{max_price/100:.2f}</p>
                     </div>
                     """, unsafe_allow_html=True)
                 with col3:
                     st.markdown(f"""
                     <div class="price-card">
-                        <p>मॉडल प्राइस (प्रति किलो) [ यह वह औसत भाव है जिस पर उस दिन ज़्यादातर किसानों की फसल बिकी होती है। इससे किसान को पता चलता है कि उस दिन मंडी में फसल का मुख्य या सामान्य रेट क्या था। ]</p>
-                        <p style="color: var(--primary); font-weight:600; font-size:1.2rem;">₹{modal_price:.2f}</p>
+                        <p> <b>मॉडल प्राइस (प्रति किलो)</b> [ यह वह औसत भाव है जिस पर उस दिन ज़्यादातर किसानों की फसल बिकी होती है। इससे किसान को पता चलता है कि उस दिन मंडी में फसल का मुख्य या सामान्य रेट क्या था। ]</p>
+                        <p style="color: var(--primary); font-weight:600; font-size:1.2rem;">₹{modal_price/100:.2f}</p>
                     </div>
                     """, unsafe_allow_html=True)
                 with col4:
                     st.markdown(f"""
                     <div class="price-card" style="background: #f0f7f0;">
-                        <p>आपका मूल्य</p>
+                        <p><b>आपका मूल्य</b></p>
                         <p style="color: var(--text); font-weight:600; font-size:1.2rem;">₹{price_input:.2f}</p>
                     </div>
                     """, unsafe_allow_html=True)
 
-                if modal_price > 0 and max_price > min_price:
-                    deviation = (modal_price - price_input) / modal_price
-                    position = (price_input - min_price) / (max_price - min_price)
+                if modal_price/100 > 0 and max_price/100 > min_price/100:
+                    deviation = ((modal_price/100) - price_input) / (modal_price/100)
+                    position = (price_input - (min_price/100)) / ((max_price/100) - (min_price/100))
                     deviation_score = max(0, deviation)
                     position_score = max(0, min(position, 1))
                     exploitation_coefficient = round((deviation_score + (1 - position_score)) / 2, 2)
