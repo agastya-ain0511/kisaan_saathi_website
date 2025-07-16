@@ -862,7 +862,7 @@ platforms = [
     {
         "name": "Email",
         "icon": "https://cdn-icons-png.flaticon.com/512/732/732200.png",
-        "handle": "support@kisaansaathi.in",
+        "handle": "help@kisaansaathi.in",
         "url": "mailto:help@kisaansaathi.in"
     }
 ]
