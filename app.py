@@ -884,8 +884,8 @@ platforms = [
     {
         "name": "Email",
         "icon": "https://cdn-icons-png.flaticon.com/512/732/732200.png",
-        "handle": "help@kisaansaathi.in",
-        "url": "mailto:help@kisaansaathi.in"
+        "handle": "office@kisaansaathi.org",
+        "url": "mailto:office@kisaansaathi.org"
     }
 ]
 
