@@ -430,6 +430,13 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
+st.markdown(f"""
+<div style="color: red; font-size: 48px;">
+    DISCLAIMER : VIVAAN KANDHARI AND AGASTYA JAIN ARE THE ONLY FOUNDERS OF िसानSaathi, ANY OTHER CLAIMS ARE FALSE AND IF OBSERVED KINDLY REPORT TO 9711111151 OR 9811915851
+</div>
+            """)
+
+
 # Top About Section with Logo and Heading
 st.markdown(f"""
 <div class="about-container">
