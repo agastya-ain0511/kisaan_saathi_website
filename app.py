@@ -430,11 +430,26 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown(f"""
-<div style="color: red; font-size: 48px;">
-    DISCLAIMER : VIVAAN KANDHARI AND AGASTYA JAIN ARE THE ONLY FOUNDERS OF िसानSaathi, ANY OTHER CLAIMS ARE FALSE AND IF OBSERVED KINDLY REPORT TO 9711111151 OR 9811915851
-</div>
-            """)
+st.markdown(
+    """
+    <div style="
+        color: red;
+        font-size: 36px;
+        font-weight: bold;
+        text-align: center;
+        padding: 20px;
+        border: 3px solid red;
+        border-radius: 10px;
+        background-color: #fff0f0;
+    ">
+        DISCLAIMER:<br>
+        Vivaan Kandhari and Agastya Jain are the only founders of किसानSaathi.<br>
+        Any other claims are false. If observed, kindly report to
+        9711111151 or 9811915851.
+    </div>
+    """,
+    unsafe_allow_html=True
+)
 
 
 # Top About Section with Logo and Heading
